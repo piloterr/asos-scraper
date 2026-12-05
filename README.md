@@ -199,7 +199,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `description` | string |  |
 | `colour_way_id` | integer |  |
 | `price_display` | string |  |
-| `compare_at_price` | object |  |
+| `compare_at_price` | null |  |
 | `product_group_id` | integer |  |
 
 ## ASOS Search API
@@ -330,7 +330,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].product_id` | integer |  |
 | `results[].colour_way_id` | integer |  |
 | `results[].price_display` | string |  |
-| `results[].compare_at_price` | object |  |
+| `results[].compare_at_price` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
