@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ASOS Product API](#asos-product-api) | `/v2/asos/product` | 1 | Read an ASOS product, including the selling price and sizes in stock. |
-| [ASOS Search API](#asos-search-api) | `/v2/asos/search` | 1 | Search ASOS by keyword and return product cards with the current selling price. |
+| [ASOS Product API](#asos-product-api) | `/v2/asos/product` | 100 | Read an ASOS product, including the selling price and sizes in stock. |
+| [ASOS Search API](#asos-search-api) | `/v2/asos/search` | 100 | Search ASOS by keyword and return product cards with the current selling price. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read an ASOS product, including the selling price and sizes in stock.
 
-`GET | POST https://api.piloterr.com/v2/asos/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/asos/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -206,7 +206,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search ASOS by keyword and return product cards with the current selling price.
 
-`GET | POST https://api.piloterr.com/v2/asos/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/asos/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -380,7 +380,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/asos/product` **1**, `/v2/asos/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/asos/product` **100**, `/v2/asos/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the ASOS API return?
 
